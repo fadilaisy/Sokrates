@@ -32,3 +32,10 @@ sessions. Follow these rules:
   Reporting is not notifying — it may reach no one — so do not tell your human
   a teammate was alerted.
 <!-- coord:end -->
+
+## Feature map
+
+Before changing UI or behaviour from a vague request ("the thing in the
+sidebar", "the approval popup"), look it up in `docs/FEATURE_MAP.md`: it maps
+each screen and label to its file and gives the steps to verify it. Update the
+map in the same commit when you add, rename or move a screen.
