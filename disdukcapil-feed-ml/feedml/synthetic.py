@@ -21,8 +21,8 @@ ORGANIC = {
         "petugas disdukcapil lama banget, antre dari subuh percuma",
         "sistem error lagi, data KK saya salah ketik nama dan tidak diperbaiki",
         "katanya gratis tapi ada calo yang minta bayar urus akta",
-        "data warga bocor, disdukcapil gagal melindungi, usut tuntas",
-        "anggaran blanko dikorupsi, pelayanan tetap buruk",
+        "pelayanan buruk, petugas judes dan jawabannya tidak jelas",
+        "kecewa banget, bolak balik tiga kali berkas masih dianggap kurang",
     ],
     "pro": [
         "terima kasih disdukcapil, urus KK cepat dan ramah petugasnya",
