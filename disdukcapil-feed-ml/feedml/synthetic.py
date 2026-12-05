@@ -21,10 +21,15 @@ ORGANIC = {
         "petugas disdukcapil lama banget, antre dari subuh percuma",
         "sistem error lagi, data KK saya salah ketik nama dan tidak diperbaiki",
         "katanya gratis tapi ada calo yang minta bayar urus akta",
+        "data warga bocor, disdukcapil gagal melindungi, usut tuntas",
+        "anggaran blanko dikorupsi, pelayanan tetap buruk",
     ],
     "pro": [
         "terima kasih disdukcapil, urus KK cepat dan ramah petugasnya",
         "layanan jemput bola akta kelahiran sangat membantu warga",
+        "layanan KK online cepat dan transparan, petugas ramah, mantap",
+        "inovasi digital adminduk memudahkan urus e-KTP tanpa calo",
+        "pemerintah hadir, pelayanan disdukcapil terbaik dan cepat",
     ],
 }
 PRO_TEMPLATES = [

@@ -58,11 +58,12 @@ class _DSU:
 
 class FeedAnalyzer:
     def __init__(self, sim_threshold=0.6, min_accounts=5, burst_hours=6.0,
-                 young_days=90, pseudonymise=True, stance_model=None):
+                 young_days=90, min_score=0.4, pseudonymise=True, stance_model=None):
         self.sim_threshold = sim_threshold
         self.min_accounts = min_accounts
         self.burst_hours = burst_hours
         self.young_days = young_days
+        self.min_score = min_score
         self.pseudonymise = pseudonymise
         if stance_model is None:
             _, train = synthetic.generate(seed=101)
@@ -103,6 +104,8 @@ class FeedAnalyzer:
             burst = 1.0 if span_h <= self.burst_hours else max(0.0, 1 - span_h / 72)
             reach = min(1.0, math.log(len(accts)) / math.log(50))
             score = round(0.4 * burst + 0.35 * young + 0.25 * reach, 3)
+            if score < self.min_score:
+                continue  # ordinary repeated phrasing, not a campaign
             campaigns.append({
                 "stance": st, "accounts": len(accts), "posts": len(members),
                 "span_hours": round(span_h, 1), "young_account_share": round(young, 2),
